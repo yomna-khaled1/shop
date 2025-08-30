@@ -1,0 +1,205 @@
+  * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f9f9f9;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: #333;
+  color: #fff;
+  position: fixed;
+  width: 100%;
+z-index: 1000;  
+top: 0;
+
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.auth a {
+  margin-left: 20px;
+  color: #fff;
+  text-decoration: none;
+  transition: 0.3s;
+}
+.auth a:hover {
+  color: #ff9800;
+}
+/* Hero Section */
+.hero {
+  height: 60vh; /* ارتفاع البانر */
+  background: url('https://images.unsplash.com/photo-1509042239860-f550ce710b93') no-repeat center center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+  position: relative;
+}
+
+/* عشان نغمق الصورة شوية */
+.hero::after {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.5);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+}
+
+.hero .tagline {
+  font-size: 20px;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+
+.hero .cafe-name {
+  font-size: 60px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.hero .subtitle {
+  font-size: 18px;
+  opacity: 0.9;
+}
+
+
+/* Main layout */
+main {
+  display: flex;
+  flex: 1;
+  padding: 20px 40px;
+  gap: 20px;
+}
+
+/* Products grid */
+.products {
+  flex: 3;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+/* Product box */
+.product {
+  width: 200px;
+  height: 200px;
+  background: #fff;
+  border-radius: 10px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.product:hover {
+  transform: scale(1.05);
+}
+
+.product img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  margin: 0 auto;
+}
+
+/* Controls (buttons + counter) */
+.controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.controls button {
+  padding: 5px 10px;
+  background: #ff9800;
+  border: none;
+  color: #fff;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.controls button:hover {
+  background: #e68900;
+}
+
+.controls span {
+  font-weight: bold;
+  font-size: 16px;
+}
+
+/* Cart */
+.cart {
+  flex: 1;
+  background: #fff;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.cart h3 {
+  margin-bottom: 10px;
+}
+
+.cart ul {
+  list-style: none;
+}
+
+.cart ul li {
+  margin-bottom: 8px;
+}
+
+.total {
+  margin-top: 15px;
+  font-weight: bold;
+  border-top: 1px solid #ddd;
+  padding-top: 10px;
+}
+.products {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr); /* الافتراضي 5 في الصف */
+  gap: 20px;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+}
+
+
+/* Footer */
+footer {
+  background: #333;
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+}

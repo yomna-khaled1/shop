@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="C:\Users\yomna khaled\OneDrive\Desktop\shop.css">
+
+  <title>Cafe Order</title>
+</head>
+<body>
+
+  <header>
+    <div class="logo">☕ Cafe</div>
+    <div class="auth">
+      <a href="#">Login</a>
+      <a href="#">Sign In</a>
+    </div>
+  </header>
+  <!-- Hero Section -->
+<section class="hero">
+  <div class="hero-content">
+    <p class="tagline">Welcome to</p>
+    <h1 class="cafe-name">☕ Cozy Cafe</h1>
+    <p class="subtitle">Your daily dose of coffee & comfort</p>
+  </div>
+</section>
+
+
+  <main>
+    <!-- Products -->
+    <!-- Products -->
+<div class="products">
+  <!-- الصف الأول -->
+  <div class="product" data-name="Coffee" data-price="20">
+    <img src="c:\Users\yomna khaled\Downloads\ante-samarzija-lsmu0rUhUOk-unsplash.jpg" alt="Coffee">
+    <h4>Coffee</h4>
+    <p>20 EGP</p>
+    <div class="controls">
+      <button onclick="updateCart('Coffee', 20, -1)">-</button>
+      <span id="Coffee-count">0</span>
+      <button onclick="updateCart('Coffee', 20, 1)">+</button>
+    </div>
+  </div>
+
+  <div class="product" data-name="Tea" data-price="15">
+    <img src="c:\Users\yomna khaled\Downloads\manki-kim-L82-kkEBOd0-unsplash.jpg" alt="Tea">
+    <h4>Tea</h4>
+    <p>15 EGP</p>
+    <div class="controls">
+      <button onclick="updateCart('Tea', 15, -1)">-</button>
+      <span id="Tea-count">0</span>
+      <button onclick="updateCart('Tea', 15, 1)">+</button>
+    </div>
+  </div>
+
+  <div class="product" data-name="Latte" data-price="25">
+    <img src="c:\Users\yomna khaled\Downloads\tabitha-turner-3n3mPoGko8g-unsplash.jpg" alt="Latte">
+    <h4>Latte</h4>
+    <p>25 EGP</p>
+    <div class="controls">
+      <button onclick="updateCart('Latte', 25, -1)">-</button>
+      <span id="Latte-count">0</span>
+      <button onclick="updateCart('Latte', 25, 1)">+</button>
+    </div>
+  </div>
+
+  <div class="product" data-name="Espresso" data-price="30">
+    <img src="c:\Users\yomna khaled\Downloads\jeremy-yap-jn-HaGWe4yw-unsplash.jpg" alt="Espresso">
+    <h4>Espresso</h4>
+    <p>30 EGP</p>
+    <div class="controls">
+      <button onclick="updateCart('Espresso', 30, -1)">-</button>
+      <span id="Espresso-count">0</span>
+      <button onclick="updateCart('Espresso', 30, 1)">+</button>
+    </div>
+  </div>
+
+  <div class="product" data-name="Cappuccino" data-price="28">
+    <img src="c:\Users\yomna khaled\Downloads\heewei-lee-N8FUz1PF9F4-unsplash.jpg" alt="Cappuccino">
+    <h4>Cappuccino</h4>
+    <p>28 EGP</p>
+    <div class="controls">
+      <button onclick="updateCart('Cappuccino', 28, -1)">-</button>
+      <span id="Cappuccino-count">0</span>
+      <button onclick="updateCart('Cappuccino', 28, 1)">+</button>
+    </div>
+  </div>
+
+  <!-- الصف الثاني -->
+  <div class="product" data-name="Hot Chocolate" data-price="22">
+    <img src="c:\Users\yomna khaled\Downloads\giancarlo-duarte-RtHw0PWCLhw-unsplash.jpg" alt="Hot Chocolate">
+    <h4>Hot Chocolate</h4>
+    <p>22 EGP</p>
+    <div class="controls">
+      <button onclick="updateCart('Hot Chocolate', 22, -1)">-</button>
+      <span id="Hot Chocolate-count">0</span>
+      <button onclick="updateCart('Hot Chocolate', 22, 1)">+</button>
+    </div>
+  </div>
+
+  <div class="product" data-name="Mocha" data-price="27">
+    <img src="c:\Users\yomna khaled\Downloads\eiliv-aceron-44d0W8JhoPc-unsplash.jpg" alt="Mocha">
+    <h4>Mocha</h4>
+    <p>27 EGP</p>
+    <div class="controls">
+      <button onclick="updateCart('Mocha', 27, -1)">-</button>
+      <span id="Mocha-count">0</span>
+      <button onclick="updateCart('Mocha', 27, 1)">+</button>
+    </div>
+  </div>
+
+  <div class="product" data-name="Americano" data-price="18">
+    <img src="c:\Users\yomna khaled\Downloads\gerson-cifuentes-JNhaaPEz3FY-unsplash.jpg" alt="Americano">
+    <h4>Americano</h4>
+    <p>18 EGP</p>
+    <div class="controls">
+      <button onclick="updateCart('Americano', 18, -1)">-</button>
+      <span id="Americano-count">0</span>
+      <button onclick="updateCart('Americano', 18, 1)">+</button>
+    </div>
+  </div>
+
+  <div class="product" data-name="Green Tea" data-price="20">
+    <img src="c:\Users\yomna khaled\Downloads\laark-boshoff-9T5FvfnmH_k-unsplash.jpg" alt="Green Tea">
+    <h4>Green Tea</h4>
+    <p>20 EGP</p>
+    <div class="controls">
+      <button onclick="updateCart('Green Tea', 20, -1)">-</button>
+      <span id="Green Tea-count">0</span>
+      <button onclick="updateCart('Green Tea', 20, 1)">+</button>
+    </div>
+  </div>
+
+  <div class="product" data-name="Herbal Tea" data-price="19">
+    <img src="c:\Users\yomna khaled\Downloads\alison-marras-vtntD9h1xBw-unsplash.jpg" alt="Herbal Tea">
+    <h4>Herbal Tea</h4>
+    <p>19 EGP</p>
+    <div class="controls">
+      <button onclick="updateCart('Herbal Tea', 19, -1)">-</button>
+      <span id="Herbal Tea-count">0</span>
+      <button onclick="updateCart('Herbal Tea', 19, 1)">+</button>
+    </div>
+  </div>
+  <!-- الصف الثالث -->
+<div class="product" data-name="Iced Coffee" data-price="23">
+  <img src="c:\Users\yomna khaled\Downloads\nathan-dumlao-vZOZJH_xkUk-unsplash.jpg" alt="Iced Coffee">
+  <h4>Iced Coffee</h4>
+  <p>23 EGP</p>
+  <div class="controls">
+    <button onclick="updateCart('Iced Coffee', 23, -1)">-</button>
+    <span id="Iced Coffee-count">0</span>
+    <button onclick="updateCart('Iced Coffee', 23, 1)">+</button>
+  </div>
+</div>
+
+<div class="product" data-name="Frappuccino" data-price="35">
+  <img src="c:\Users\yomna khaled\Downloads\victor-rutka-4FujjkcI40g-unsplash.jpg" alt="Frappuccino">
+  <h4>Frappuccino</h4>
+  <p>35 EGP</p>
+  <div class="controls">
+    <button onclick="updateCart('Frappuccino', 35, -1)">-</button>
+    <span id="Frappuccino-count">0</span>
+    <button onclick="updateCart('Frappuccino', 35, 1)">+</button>
+  </div>
+</div>
+
+<div class="product" data-name="Caramel Latte" data-price="32">
+  <img src="c:\Users\yomna khaled\Downloads\daniela-RKaG5aasouc-unsplash.jpg" alt="Caramel Latte">
+  <h4>Caramel Latte</h4>
+  <p>32 EGP</p>
+  <div class="controls">
+    <button onclick="updateCart('Caramel Latte', 32, -1)">-</button>
+    <span id="Caramel Latte-count">0</span>
+    <button onclick="updateCart('Caramel Latte', 32, 1)">+</button>
+  </div>
+</div>
+
+<div class="product" data-name="Matcha Latte" data-price="30">
+  <img src="c:\Users\yomna khaled\Downloads\alana-harris-C63YZ33DdvY-unsplash.jpg" alt="Matcha Latte">
+  <h4>Matcha Latte</h4>
+  <p>30 EGP</p>
+  <div class="controls">
+    <button onclick="updateCart('Matcha Latte', 30, -1)">-</button>
+    <span id="Matcha Latte-count">0</span>
+    <button onclick="updateCart('Matcha Latte', 30, 1)">+</button>
+  </div>
+</div>
+
+<div class="product" data-name="Chai Latte" data-price="28">
+  <img src="c:\Users\yomna khaled\Downloads\rene-porter-zI27XpN1GdA-unsplash.jpg" alt="Chai Latte">
+  <h4>Chai Latte</h4>
+  <p>28 EGP</p>
+  <div class="controls">
+    <button onclick="updateCart('Chai Latte', 28, -1)">-</button>
+    <span id="Chai Latte-count">0</span>
+    <button onclick="updateCart('Chai Latte', 28, 1)">+</button>
+  </div>
+</div>
+
+<!-- الصف الرابع -->
+<div class="product" data-name="Iced Tea" data-price="20">
+  <img src="c:\Users\yomna khaled\Downloads\content-pixie-mAYaGExwdEo-unsplash.jpg" alt="Iced Tea">
+  <h4>Iced Tea</h4>
+  <p>20 EGP</p>
+  <div class="controls">
+    <button onclick="updateCart('Iced Tea', 20, -1)">-</button>
+    <span id="Iced Tea-count">0</span>
+    <button onclick="updateCart('Iced Tea', 20, 1)">+</button>
+  </div>
+</div>
+
+<div class="product" data-name="Lemonade" data-price="18">
+  <img src="c:\Users\yomna khaled\Downloads\keesha-s-kitchen-1x9OTxdQCe8-unsplash.jpg" alt="Lemonade">
+  <h4>Lemonade</h4>
+  <p>18 EGP</p>
+  <div class="controls">
+    <button onclick="updateCart('Lemonade', 18, -1)">-</button>
+    <span id="Lemonade-count">0</span>
+    <button onclick="updateCart('Lemonade', 18, 1)">+</button>
+  </div>
+</div>
+
+<div class="product" data-name="Smoothie" data-price="40">
+  <img src="c:\Users\yomna khaled\Downloads\sara-julie-9Gz5bMWdGYE-unsplash.jpg" alt="Smoothie">
+  <h4>Smoothie</h4>
+  <p>40 EGP</p>
+  <div class="controls">
+    <button onclick="updateCart('Smoothie', 40, -1)">-</button>
+    <span id="Smoothie-count">0</span>
+    <button onclick="updateCart('Smoothie', 40, 1)">+</button>
+  </div>
+</div>
+
+<div class="product" data-name="Orange Juice" data-price="22">
+  <img src="c:\Users\yomna khaled\Downloads\abhishek-hajare-kkrXVKK-jhg-unsplash.jpg" alt="Orange Juice">
+  <h4>Orange Juice</h4>
+  <p>22 EGP</p>
+  <div class="controls">
+    <button onclick="updateCart('Orange Juice', 22, -1)">-</button>
+    <span id="Orange Juice-count">0</span>
+    <button onclick="updateCart('Orange Juice', 22, 1)">+</button>
+  </div>
+</div>
+
+<div class="product" data-name="Milkshake" data-price="35">
+  <img src="c:\Users\yomna khaled\Downloads\clarissa-carbungco-uy9DJw9e_vs-unsplash.jpg" alt="Milkshake">
+  <h4>Milkshake</h4>
+  <p>35 EGP</p>
+  <div class="controls">
+    <button onclick="updateCart('Milkshake', 35, -1)">-</button>
+    <span id="Milkshake-count">0</span>
+    <button onclick="updateCart('Milkshake', 35, 1)">+</button>
+  </div>
+</div>
+
+</div>
+
+
+
+    <!-- Cart -->
+    <div class="cart">
+      <h3>Cart</h3>
+      <ul id="cart-list"></ul>
+      <div class="total">Total: <span id="total-price">0</span> EGP</div>
+    </div>
+  </main>
+
+  <footer>
+    <p>Contact us: info@cafe.com | +20 100 000 0000</p>
+  </footer>
+
+  <script>
+    let cart = {};
+
+    function updateCart(item, price, change) {
+      if (!cart[item]) {
+        cart[item] = { qty: 0, price: price };
+      }
+      cart[item].qty += change;
+      if (cart[item].qty < 0) cart[item].qty = 0;
+
+      document.getElementById(item + "-count").innerText = cart[item].qty;
+      renderCart();
+    }
+
+    function renderCart() {
+      let list = document.getElementById("cart-list");
+      let totalPrice = 0;
+      list.innerHTML = "";
+
+      for (let item in cart) {
+        if (cart[item].qty > 0) {
+          let li = document.createElement("li");
+          li.innerText = `${cart[item].qty} × ${item} = ${cart[item].qty * cart[item].price} EGP`;
+          list.appendChild(li);
+          totalPrice += cart[item].qty * cart[item].price;
+        }
+      }
+
+      document.getElementById("total-price").innerText = totalPrice;
+    }
+  </script>
+
+</body>
+</html>
